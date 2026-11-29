@@ -1,4 +1,4 @@
-![CosmicEye](docs/assets/cosmiceye-banner.svg)
+![CosmicEye](docs/assets/cosmiceye-banner.png)
 
 [English](README.md) · [Türkçe](README.tr.md)
 
